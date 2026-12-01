@@ -108,7 +108,7 @@ We focus on **software development, AI applications, IoT, cloud-native, observab
 ## 📞 联系我们 · Contact Us
 
 - 🌍 官网 · Website: <https://www.mickeybee.cn/>
-- 📝 技术博客 · Blog: <https://blog.mickeyzzc.tech/>
+- 📝 技术博客 · Blog: <https://blog.mickeyzzc.top/>
 - 📧 邮箱 · Email: [mickey_zzc@mickeybee.cn](mailto:mickey_zzc@mickeybee.cn)
 
 ---

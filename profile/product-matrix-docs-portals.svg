@@ -1,4 +1,4 @@
-<svg class="tm" width="980" height="410" viewBox="0 0 980 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mi&amp;Bee Studio 专题视图 · 文档与门户：组织主页、mibee-docs、MiBee Eye 门户、技术博客与 Hugo 主题，共 5 个公开仓库">
+<svg class="tm" width="980" height="410" viewBox="0 0 980 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mi&amp;Bee Studio 专题视图 · 文档与门户：组织主页、mibee-docs、MiBeeEye 门户、技术博客与 Hugo 主题，共 5 个公开仓库">
       <style>
         .tm{font-family:'Cascadia Code','JetBrains Mono',Consolas,Menlo,'Courier New',monospace;
           --bg:#0b0f16;--panel:#10161f;--edgest:#26313f;--fg:#e6edf3;--dim:#7d8b99;--frame:#1f2733;
@@ -103,7 +103,7 @@
       <text class="ln lbl-note" style="--d:2.0s" x="144" y="286" text-anchor="middle">组织主页 · 全景</text>
       <text class="ln lbl-note" style="--d:2.05s" x="332" y="286" text-anchor="middle">产品手册 → 核心矩阵</text>
       <text class="ln lbl-note" style="--d:2.08s" x="332" y="304" text-anchor="middle">MiBeeNvr · MiBeeSteward · MiBeeBell</text>
-      <text class="ln lbl-note" style="--d:2.1s" x="520" y="286" text-anchor="middle">MiBee Eye 门户</text>
+      <text class="ln lbl-note" style="--d:2.1s" x="520" y="286" text-anchor="middle">MiBeeEye 门户</text>
       <text class="ln lbl-note" style="--d:1.2s" x="708" y="320" text-anchor="middle">Hugo 博客 · 纯 Hugo Pipes 主题</text>
 
       <!-- footer -->

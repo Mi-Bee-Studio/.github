@@ -12,7 +12,7 @@ We focus on **software development, AI applications, IoT, cloud-native, observab
 
 <div align="center">
   <a href="https://github.com/orgs/Mi-Bee-Studio/repositories?type=public" title="查看全部公开仓库">
-    <img src="product-matrix.svg" alt="Mi&amp;Bee Studio 产品矩阵 · 核心主线：终端设备 → 协议库 → 平台服务，收录 16 个公开仓库、18 条关系边；MiBeeBell、MiBeeReach、MiBeeVision 为闭源产品（Bell / Reach / Vision 经 mickeyzzc/releases 发布）">
+    <img src="product-matrix.svg" alt="Mi&amp;Bee Studio 产品矩阵 · 核心主线：终端设备 → 协议库 → 平台服务，收录 16 个公开仓库、18 条关系边；MiBeeBell 已开源（AGPL-3.0），MiBeeReach、MiBeeVision 为闭源产品（Reach / Vision 经 mickeyzzc/releases 发布）">
   </a>
 </div>
 
